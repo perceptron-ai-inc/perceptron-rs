@@ -15,7 +15,7 @@ async fn main() -> Result<(), perceptron_ai::PerceptronError> {
         .api_key("my-api-key");
 
     let request = AnalyzeRequest::new(
-        "model-name",
+        "perceptron-mk1.6",
         "Describe this image",
         "https://example.com/image.jpg",
     )

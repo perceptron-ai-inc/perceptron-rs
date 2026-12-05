@@ -9,7 +9,7 @@ use crate::types::OutputFormat;
 #[derive(Debug, Clone, PartialEq, Serialize, Deserialize)]
 #[cfg_attr(feature = "schema", derive(schemars::JsonSchema))]
 pub struct Model {
-    /// Model identifier (e.g. `"isaac-0.1"`)
+    /// Model identifier (e.g. `"perceptron-mk1.6"`)
     pub id: String,
     /// Human-readable model name.
     pub name: String,
